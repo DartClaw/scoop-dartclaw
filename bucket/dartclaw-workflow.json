@@ -1,12 +1,12 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "description": "Standalone DartClaw workflow host (no server, channels or web UI)",
   "homepage": "https://github.com/DartClaw/dartclaw",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/DartClaw/dartclaw/releases/download/v0.30.0/dartclaw-workflow-v0.30.0-windows-x64.zip",
-      "hash": "588cac7bbd0f798e92c705774bdf2daed2f37005134aff8e6f2216ca44542b74"
+      "url": "https://github.com/DartClaw/dartclaw/releases/download/v0.31.0/dartclaw-workflow-v0.31.0-windows-x64.zip",
+      "hash": "72eaaa3a6d7db3b1550ebeb55b8ceccd1137b7337c2886bef97bc225c583fe77"
     }
   },
   "bin": "bin\\dartclaw-workflow.exe",

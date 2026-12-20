@@ -1,12 +1,12 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "description": "Security-conscious AI agent runtime",
   "homepage": "https://github.com/DartClaw/dartclaw",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/DartClaw/dartclaw/releases/download/v0.30.0/dartclaw-v0.30.0-windows-x64.zip",
-      "hash": "165d8e82acf3b7000e25499ad54d43ed2379c80b5a97615c94d6657287e1aae2"
+      "url": "https://github.com/DartClaw/dartclaw/releases/download/v0.31.0/dartclaw-v0.31.0-windows-x64.zip",
+      "hash": "8243ca338d23b8d9e9f3a8c8deb4ebedaa4f05f416bbf72a6cd7dc032c72a016"
     }
   },
   "bin": "bin\\dartclaw.exe",
